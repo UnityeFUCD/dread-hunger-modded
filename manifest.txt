@@ -1,8 +1,8 @@
 version 1.0
-app 45ee97c2df27b309fccc49bccadc48127d7195663d3c98f50a8edd61e883525e 200704 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Dread_Hunger_Modded.45ee97c2df.exe
+app 49fc4618941c2ca59696eaecbc43731a29c980e8898094439e61ef8eafd963f3 200704 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Dread_Hunger_Modded.49fc461894.exe
 file Engine.ini 8ee11ed48974b6baf05ecbe35b0e728c48141d293d6420a1dd2e469ead0a589c 118 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Engine.8ee11ed489.ini
 file paks/Maridia_Fixes_9_P.pak a07541a75f30773277a7134a9ee453c42ae43bc975aa39b1158de4a23b0508e0 1371280 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Maridia_Fixes_9_P.a07541a75f.pak
-file paks/Maridia_Pack_9_P.pak 89d8a487d7105e5180eb7d96d739125a158d67dbec791a20b8735d8d835f7da7 45669643 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Maridia_Pack_9_P.89d8a487d7.pak
+file paks/Maridia_Pack_9_P.pak 8d496f4121261225812358a7184caa1ef53ab8999a724003bd3521d732ecb6fc 45671441 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Maridia_Pack_9_P.8d496f4121.pak
 file paks/Te_TotemMod_Client_p.pak 329c5d1ef1995905e1c120e920ea1c7d2770c0247e76a062d33730a90ae75f22 214098956 https://dhs-down-ov.moeyy.cn/cuimods/playmod/69ac32c59441616fbaee234d20ac078c/Te_TotemMod_Client_p.pak?t=1760416199
 file server_bin/DSOUND.dll d5338577c9c32274ae6800d4a632aab81ed5b99cf0a3eb6ab066852b02174e83 92672 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/DSOUND.d5338577c9.dll
 file server_bin/Mods/mods.txt cef70224647926dfc1d110b89472eeaea049c50a21339589b9c4d62c45c26bec 15 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/mods.cef7022464.txt
