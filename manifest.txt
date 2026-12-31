@@ -1,5 +1,5 @@
 version 1.0
-app baf6ab468f4753dd09b358f2bb78dec0e893a2df9f829b2867b2588dade5692a 328192 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Dread_Hunger_Modded.baf6ab468f.exe
+app c3021a997937302aa802fc0d691ed856cc3742871855e9c8a2604939602b0760 330240 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Dread_Hunger_Modded.c3021a9979.exe
 file cloud/Door.cs 2805469a2fdc57fc0412b6d013f43ab7a5c016273930f39df72c87f5b69132af 36622 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Door.2805469a2f.cs
 file cloud/DoorMain.cs d2418d1efb1c229a6c956d752fd845a710a66bf189e0f0152ac19ad5d3eeb795 2814 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/DoorMain.d2418d1efb.cs
 file Engine.ini 8ee11ed48974b6baf05ecbe35b0e728c48141d293d6420a1dd2e469ead0a589c 118 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Engine.8ee11ed489.ini
@@ -20,7 +20,7 @@ file server_bin/Mods/SandboxMod/Scripts/games.lua 2461626f6fc17ebfd7b27a0b292fd8
 file server_bin/Mods/SandboxMod/Scripts/hunt.lua e1b410df518d7b7aef98cc9a42d6e5b39baa456a2b91ea889df60db6df6b261f 26563 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/hunt.e1b410df51.lua
 file server_bin/Mods/SandboxMod/Scripts/jacob.lua c62503ae783bba66c19d8a6d6b5c3a5dad1d922a5500605559685a2e220e33a2 9517 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/jacob.c62503ae78.lua
 file server_bin/Mods/SandboxMod/Scripts/lobby.lua 6177a4051e32c3e92bebbb93fc82d7458ae83e199f8f84b0f235e929a59c0615 24370 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/lobby.6177a4051e.lua
-file server_bin/Mods/SandboxMod/Scripts/main.lua 7d3273f01719c41dfea2b8bff8e5d3f3d5aac0eca9577ade28536624f57672fe 190976 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/main.7d3273f017.lua
+file server_bin/Mods/SandboxMod/Scripts/main.lua 3aba5c44fa5c48b13a42e87333a72b6396ce578153517ed15006e567801fc54f 193462 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/main.3aba5c44fa.lua
 file server_bin/Mods/SandboxMod/Scripts/menu.lua c7be542a0ed9c8f06e6682d06eba00c75f8a05f5546cba45402201cbc9db07ce 28361 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/menu.c7be542a0e.lua
 file server_bin/Mods/SandboxMod/Scripts/music.lua 1dedd17273e7d3f9b3a9d2bed0852ce7f847bf3db1fea1f50fe8e7f5c3d3d191 7155 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/music.1dedd17273.lua
 file server_bin/Mods/SandboxMod/Scripts/pit.lua 6b4c7527e740149813be667e656158517664459643f1449862675915f53a387a 16944 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/pit.6b4c7527e7.lua
@@ -29,7 +29,7 @@ file server_bin/Mods/SandboxMod/Scripts/sail.lua c8097721070c56b5b09bac30708e418
 file server_bin/Mods/SandboxMod/Scripts/tommy.lua f3987725de9f84d4e1c29f95aeeb0defdc3a53ac7b7f21cdbcc6e7509d63f924 13137 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/tommy.f3987725de.lua
 file server_bin/Mods/SandboxMod/Scripts/trip.lua 90012b7e2c1380fdd960a223ae9bf1c3215904d4542c80f54dc6ed1cfd4eca00 57350 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/trip.90012b7e2c.lua
 file server_bin/Mods/SandboxMod/Scripts/ui.lua efb29e0058b8dd95da6ee77df081e72a8a06a28c75b562de99e3655fc18f339f 21190 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/ui.efb29e0058.lua
-file server_bin/Mods/SandboxMod/Scripts/voice.lua bfacd73e267316a36731bfe2be6f3a3552ed59472147476aa3124307968314b0 3600 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/voice.bfacd73e26.lua
+file server_bin/Mods/SandboxMod/Scripts/voice.lua 1c62f84457d34ce4b3fc8ad34914dc172c47161b5fb9818764cbda857bddf325 5885 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/voice.1c62f84457.lua
 file server_bin/Mods/SandboxMod/Scripts/wait.lua 6d15ef60a34719a1a807525f1418989a25f35f0b6d9eabc4bf0c1a2d4efa0c93 11018 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/wait.6d15ef60a3.lua
 file server_bin/UE4SS-LICENSE.txt 901cd1420d061c3024c3893b8edabb8564ab37b23885f988d039b8ad99f72e11 1383 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/UE4SS-LICENSE.901cd1420d.txt
 file server_bin/UE4SS-settings.ini 5b8956c91ae200f7ccf10e5c3f4bb04bef7bb7532f480d5ef899f094c9ec87cf 5180 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/UE4SS-settings.5b8956c91a.ini
