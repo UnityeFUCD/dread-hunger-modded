@@ -1,5 +1,5 @@
 version 1.0
-app c3021a997937302aa802fc0d691ed856cc3742871855e9c8a2604939602b0760 330240 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Dread_Hunger_Modded.c3021a9979.exe
+app 622d4132851886121ce7b8e26ce270ae3cb08c5f038013456ebefa730b2b97f7 331264 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Dread_Hunger_Modded.622d413285.exe
 file cloud/Door.cs 2805469a2fdc57fc0412b6d013f43ab7a5c016273930f39df72c87f5b69132af 36622 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Door.2805469a2f.cs
 file cloud/DoorMain.cs d2418d1efb1c229a6c956d752fd845a710a66bf189e0f0152ac19ad5d3eeb795 2814 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/DoorMain.d2418d1efb.cs
 file Engine.ini 8ee11ed48974b6baf05ecbe35b0e728c48141d293d6420a1dd2e469ead0a589c 118 https://github.com/UnityeFUCD/dread-hunger-modded/releases/download/files/Engine.8ee11ed489.ini
